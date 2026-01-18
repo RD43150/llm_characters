@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm_characters"                # Your library name (unique on PyPI)
+version = "0.1.0"                  # Semantic versioning
+description = "A simple library to create characters through common LLM APIs"
+readme = "README.md"               # Optional, but recommended
+authors = [
+  { name = "RD43150", email = "Fidardumham@gmail.com" }
+]
+license = { file = "LICENSE" }
+requires-python = ">=3.9"          # Minimum Python version
+dependencies = [
+    "requests>=2.28"
+]
+
+[project.urls]
+Homepage = "https://github.com/fidardumham/llm_characters"
